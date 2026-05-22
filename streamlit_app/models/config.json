@@ -1,0 +1,6 @@
+{
+  "class_names": ["NonViolence", "Violence"],
+  "img_size": [224, 224],
+  "seq_len": 20,
+  "num_classes": 2
+}

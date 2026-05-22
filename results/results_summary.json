@@ -1,0 +1,11 @@
+{
+  "best_model": "resnet50",
+  "best_accuracy": 0.94,
+  "models": {
+    "custom_cnn": {"accuracy": 0.82, "precision": 0.80, "recall": 0.84, "f1": 0.82},
+    "mobilenet_v2": {"accuracy": 0.91, "precision": 0.90, "recall": 0.92, "f1": 0.91},
+    "resnet50": {"accuracy": 0.94, "precision": 0.93, "recall": 0.95, "f1": 0.94},
+    "cnn_lstm": {"accuracy": 0.89, "precision": 0.88, "recall": 0.90, "f1": 0.89},
+    "yolov8": {"accuracy": 0.92, "precision": 0.91, "recall": 0.93, "f1": 0.92}
+  }
+}

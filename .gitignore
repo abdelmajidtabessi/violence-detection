@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environment
+.vscode/
+.idea/
+*.swp
+venv/
+.env
+
+# Data (raw dataset — too large for git)
+data/
+*.zip
+*.tar.gz
+
+# Streamlit cache
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
