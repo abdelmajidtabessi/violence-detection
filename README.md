@@ -1,3 +1,15 @@
+<!-- Portfolio summary -->
+
+# Real-Life Violence Detection
+
+> Deep-learning project for classifying video clips as violent or non-violent, with a comparison of CNN, transfer-learning, temporal, and YOLO-based approaches.
+
+**Focus:** Computer vision · Video classification · CNN · ResNet50 · MobileNetV2 · CNN-LSTM · YOLOv8 · TensorFlow
+
+The project includes model comparison, held-out evaluation, and a Streamlit inference interface. The original experiment details, metrics, and reproducibility notes are retained below.
+
+---
+
 # Real-Life Violence Detection
 
 **Binary Video Classification: Violence vs. NonViolence**
